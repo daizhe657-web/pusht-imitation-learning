@@ -1,0 +1,7 @@
+# Install only in external/diffusion_runtime (system-site-packages venv).
+# The model-card training commit uses the legacy in-policy normalizers.
+diffusers==0.32.2
+huggingface-hub==0.28.1
+safetensors==0.5.3
+einops==0.8.1
+draccus==0.10.0

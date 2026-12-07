@@ -1,0 +1,3 @@
+# Agent dependencies, installed into D:\conda-envs\pytorch.
+langchain==1.5.0
+langchain-openai==1.8.0

@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "by_strategy": {
+    "baseline": {
+      "episodes": 300,
+      "successes": 6,
+      "mean_final": 0.16535835408494315,
+      "new_successes": [],
+      "lost_successes": []
+    },
+    "all_near": {
+      "episodes": 300,
+      "successes": 8,
+      "mean_final": 0.18381888072924144,
+      "new_successes": [
+        13204,
+        13230,
+        13235,
+        13328,
+        13345,
+        13397
+      ],
+      "lost_successes": [
+        13255,
+        13302,
+        13305,
+        13351
+      ]
+    },
+    "one_small": {
+      "episodes": 300,
+      "successes": 3,
+      "mean_final": 0.1665077085459555,
+      "new_successes": [
+        13230,
+        13328
+      ],
+      "lost_successes": [
+        13255,
+        13302,
+        13305,
+        13310,
+        13351
+      ]
+    }
+  },
+  "actual_handoffs": {
+    "all_near": {
+      "baseline": {
+        "episodes": 32,
+        "successes": 6,
+        "mean_final": 0.5998845648882792,
+        "new_successes": [],
+        "lost_successes": []
+      },
+      "switched": {
+        "episodes": 32,
+        "successes": 8,
+        "mean_final": 0.7729520021785757,
+        "new_successes": [
+          13204,
+          13230,
+          13235,
+          13328,
+          13345,
+          13397
+        ],
+        "lost_successes": [
+          13255,
+          13302,
+          13305,
+          13351
+        ]
+      },
+      "episodes": 32,
+      "mean_at_handoff": 0.7433969949280446,
+      "mean_paired_delta": 0.1730674372902965,
+      "paired_delta_bootstrap_95": [
+        0.025262185119854477,
+        0.3190661595292105
+      ],
+      "higher": 21,
+      "lower": 11,
+      "tied": 0
+    },
+    "one_small": {
+      "baseline": {
+        "episodes": 29,
+        "successes": 6,
+        "mean_final": 0.6558172008494761,
+        "new_successes": [],
+        "lost_successes": []
+      },
+      "switched": {
+        "episodes": 29,
+        "successes": 3,
+        "mean_final": 0.667707074584087,
+        "new_successes": [
+          13230,
+          13328
+        ],
+        "lost_successes": [
+          13255,
+          13302,
+          13305,
+          13310,
+          13351
+        ]
+      },
+      "episodes": 29,
+      "mean_at_handoff": 0.7903668195009174,
+      "mean_paired_delta": 0.011889873734610755,
+      "paired_delta_bootstrap_95": [
+        -0.13603052209907832,
+        0.16974453446529808
+      ],
+      "higher": 12,
+      "lower": 17,
+      "tied": 0
+    }
+  }
+}

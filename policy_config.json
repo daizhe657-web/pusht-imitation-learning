@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "backend": "pretrained_diffusion",
+  "checkpoint": "external/pretrained/lerobot_diffusion_pusht_84a7c231/model.safetensors",
+  "device": "cuda",
+  "sampler_seed": 42,
+  "offline_only": true,
+  "default_batch_id": "batch_20261117_185004_515063",
+  "legacy_checkpoint": "outputs/history_experiments/history_20261117_104804_349840/two_frame/best.pt",
+  "scope": "Official external pretrained working policy; not locally trained or a controlled architecture ablation."
+}
