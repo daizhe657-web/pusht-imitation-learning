@@ -1,0 +1,34 @@
+# Local datasets, third-party checkouts, environments and experiment artifacts
+/data/
+/external/
+/outputs/
+
+# Python and tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.vscode/
+*.egg-info/
+
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/Obsidian/
+
+# Model files and media are retained locally
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.mp4
+*.gif
+*.zip
